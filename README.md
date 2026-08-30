@@ -30,6 +30,12 @@ pip install -r requirements.txt
 
 Datasets, trained weights, and generated experiment outputs are not stored in this repository.
 
+## Citation
+
+If you use this repository in your work, please cite:
+
+Nooruddin, N., Dembani, R., & Maitlo, N. (2020). HGR: Hand-Gesture-Recognition based text input method for AR/VR wearable devices. *2020 IEEE International Conference on Systems, Man, and Cybernetics (SMC)*, 744–751. https://doi.org/10.1109/SMC42975.2020.9283348
+
 ## License
 
 This project is available under the MIT License.
